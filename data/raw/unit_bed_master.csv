@@ -1,0 +1,243 @@
+bed_id,hospital_id,hospital_name,unit_id,unit_name,ward_type,bed_type,operational_status,isolation_capable
+H01-ED-B01,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B02,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B03,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B04,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B05,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B06,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B07,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B08,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B09,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B10,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B11,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B12,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B13,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B14,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B15,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B16,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B17,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B18,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B19,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B20,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B21,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B22,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B23,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B24,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B25,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ED-B26,H01,Aarogya General Hospital,H01-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H01-ICU-B01,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B02,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B03,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B04,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B05,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B06,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B07,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,True
+H01-ICU-B08,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B09,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B10,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B11,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B12,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B13,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B14,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,True
+H01-ICU-B15,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-ICU-B16,H01,Aarogya General Hospital,H01-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H01-GMA-B01,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B02,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B03,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B04,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B05,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B06,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B07,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,True
+H01-GMA-B08,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B09,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B10,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B11,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B12,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B13,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B14,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,True
+H01-GMA-B15,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B16,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B17,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B18,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B19,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B20,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B21,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,True
+H01-GMA-B22,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B23,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B24,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B25,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B26,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B27,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B28,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,True
+H01-GMA-B29,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMA-B30,H01,Aarogya General Hospital,H01-GMA,General Medicine A,General Ward,General,Operational,False
+H01-GMB-B01,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B02,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B03,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B04,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B05,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B06,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B07,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,True
+H01-GMB-B08,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B09,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B10,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B11,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B12,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B13,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B14,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,True
+H01-GMB-B15,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B16,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B17,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B18,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B19,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B20,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B21,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,True
+H01-GMB-B22,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B23,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B24,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B25,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B26,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B27,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,False
+H01-GMB-B28,H01,Aarogya General Hospital,H01-GMB,General Medicine B,General Ward,General,Operational,True
+H01-CAR-B01,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B02,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B03,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B04,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B05,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B06,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B07,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,True
+H01-CAR-B08,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B09,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B10,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B11,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B12,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B13,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B14,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,True
+H01-CAR-B15,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B16,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B17,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-CAR-B18,H01,Aarogya General Hospital,H01-CAR,Cardiology,General Ward,Telemetry,Operational,False
+H01-SUR-B01,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B02,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B03,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B04,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B05,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B06,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B07,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,True
+H01-SUR-B08,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B09,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B10,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B11,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B12,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B13,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B14,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,True
+H01-SUR-B15,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B16,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B17,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B18,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B19,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B20,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B21,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,True
+H01-SUR-B22,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B23,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B24,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B25,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B26,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B27,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H01-SUR-B28,H01,Aarogya General Hospital,H01-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,True
+H01-ORT-B01,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B02,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B03,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B04,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B05,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B06,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B07,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,True
+H01-ORT-B08,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B09,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B10,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B11,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B12,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B13,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B14,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,True
+H01-ORT-B15,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B16,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B17,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B18,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B19,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ORT-B20,H01,Aarogya General Hospital,H01-ORT,Orthopaedics,Surgical Ward,Surgical,Operational,False
+H01-ISO-B01,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H01-ISO-B02,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H01-ISO-B03,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H01-ISO-B04,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H01-ISO-B05,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H01-ISO-B06,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H01-ISO-B07,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H01-ISO-B08,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H01-ISO-B09,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H01-ISO-B10,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H01-ISO-B11,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H01-ISO-B12,H01,Aarogya General Hospital,H01-ISO,Isolation Unit,Isolation,Isolation,Operational,True
+H02-ED-B01,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ED-B02,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ED-B03,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ED-B04,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ED-B05,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ED-B06,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ED-B07,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ED-B08,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ED-B09,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ED-B10,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ED-B11,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ED-B12,H02,Aarogya Lakeside Hospital,H02-ED,Emergency Department,Emergency,ED Bay,Operational,False
+H02-ICU-B01,H02,Aarogya Lakeside Hospital,H02-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H02-ICU-B02,H02,Aarogya Lakeside Hospital,H02-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H02-ICU-B03,H02,Aarogya Lakeside Hospital,H02-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H02-ICU-B04,H02,Aarogya Lakeside Hospital,H02-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H02-ICU-B05,H02,Aarogya Lakeside Hospital,H02-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H02-ICU-B06,H02,Aarogya Lakeside Hospital,H02-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H02-ICU-B07,H02,Aarogya Lakeside Hospital,H02-ICU,Intensive Care Unit,Critical Care,ICU,Operational,True
+H02-ICU-B08,H02,Aarogya Lakeside Hospital,H02-ICU,Intensive Care Unit,Critical Care,ICU,Operational,False
+H02-GEN-B01,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B02,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B03,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B04,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B05,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B06,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B07,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,True
+H02-GEN-B08,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B09,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B10,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B11,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B12,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B13,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B14,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,True
+H02-GEN-B15,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B16,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B17,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B18,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B19,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B20,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B21,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,True
+H02-GEN-B22,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B23,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B24,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B25,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-GEN-B26,H02,Aarogya Lakeside Hospital,H02-GEN,General Medicine,General Ward,General,Operational,False
+H02-SUR-B01,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B02,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B03,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B04,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B05,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B06,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B07,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,True
+H02-SUR-B08,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B09,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B10,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B11,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B12,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B13,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B14,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,True
+H02-SUR-B15,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B16,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B17,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False
+H02-SUR-B18,H02,Aarogya Lakeside Hospital,H02-SUR,Surgical Ward,Surgical Ward,Surgical,Operational,False

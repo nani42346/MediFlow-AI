@@ -1,0 +1,114 @@
+equipment_id,equipment_name,unit_id,equipment_status,maintenance_due_date,availability
+EQP-0001,Defibrillator,H01-ED,Functional,2027-03-11,In Use
+EQP-0002,Defibrillator,H01-ED,Functional,2027-04-11,In Use
+EQP-0003,Defibrillator,H01-ED,Functional,2027-04-16,In Use
+EQP-0004,Patient monitor,H01-ED,Functional,2026-12-18,Available
+EQP-0005,Patient monitor,H01-ED,Under Maintenance,2027-04-04,Unavailable
+EQP-0006,Patient monitor,H01-ED,Functional,2026-12-25,Available
+EQP-0007,Patient monitor,H01-ED,Under Maintenance,2027-03-20,Unavailable
+EQP-0008,Patient monitor,H01-ED,Functional,2027-04-05,Available
+EQP-0009,Patient monitor,H01-ED,Functional,2026-12-22,Available
+EQP-0010,Portable X-ray,H01-ED,Functional,2027-03-08,In Use
+EQP-0011,Ventilator,H01-ICU,Functional,2026-12-15,In Use
+EQP-0012,Ventilator,H01-ICU,Functional,2027-03-09,In Use
+EQP-0013,Ventilator,H01-ICU,Functional,2027-04-11,In Use
+EQP-0014,Ventilator,H01-ICU,Under Maintenance,2027-03-04,Unavailable
+EQP-0015,Ventilator,H01-ICU,Functional,2027-01-24,Available
+EQP-0016,Ventilator,H01-ICU,Functional,2027-01-17,In Use
+EQP-0017,Patient monitor,H01-ICU,Functional,2027-01-23,Available
+EQP-0018,Patient monitor,H01-ICU,Functional,2027-01-04,Available
+EQP-0019,Patient monitor,H01-ICU,Functional,2027-03-05,Available
+EQP-0020,Patient monitor,H01-ICU,Functional,2027-04-06,Available
+EQP-0021,Patient monitor,H01-ICU,Functional,2027-04-06,In Use
+EQP-0022,Patient monitor,H01-ICU,Functional,2027-03-09,Available
+EQP-0023,Infusion pump,H01-ICU,Functional,2027-02-05,Available
+EQP-0024,Infusion pump,H01-ICU,Functional,2027-02-27,Available
+EQP-0025,Infusion pump,H01-ICU,Functional,2027-04-07,Available
+EQP-0026,Infusion pump,H01-ICU,Functional,2027-03-26,Available
+EQP-0027,Infusion pump,H01-ICU,Functional,2027-04-12,Available
+EQP-0028,Infusion pump,H01-ICU,Faulty,2026-12-25,Unavailable
+EQP-0029,Infusion pump,H01-GMA,Functional,2027-03-24,In Use
+EQP-0030,Infusion pump,H01-GMA,Functional,2027-01-11,In Use
+EQP-0031,Infusion pump,H01-GMA,Faulty,2027-02-13,Unavailable
+EQP-0032,Infusion pump,H01-GMA,Functional,2027-01-05,In Use
+EQP-0033,Infusion pump,H01-GMA,Functional,2027-03-02,Available
+EQP-0034,Patient monitor,H01-GMA,Functional,2027-03-22,In Use
+EQP-0035,Patient monitor,H01-GMA,Functional,2026-12-19,In Use
+EQP-0036,Patient monitor,H01-GMA,Functional,2027-02-18,In Use
+EQP-0037,Infusion pump,H01-GMB,Functional,2027-01-27,In Use
+EQP-0038,Infusion pump,H01-GMB,Functional,2027-01-11,In Use
+EQP-0039,Infusion pump,H01-GMB,Under Maintenance,2027-01-03,Unavailable
+EQP-0040,Infusion pump,H01-GMB,Functional,2027-04-15,Available
+EQP-0041,Infusion pump,H01-GMB,Functional,2027-01-22,Available
+EQP-0042,Patient monitor,H01-GMB,Functional,2027-03-24,Available
+EQP-0043,Patient monitor,H01-GMB,Functional,2027-02-26,Available
+EQP-0044,Patient monitor,H01-GMB,Functional,2027-03-18,In Use
+EQP-0045,Infusion pump,H01-CAR,Functional,2026-12-17,In Use
+EQP-0046,Infusion pump,H01-CAR,Functional,2027-03-25,Available
+EQP-0047,Infusion pump,H01-CAR,Functional,2027-01-05,Available
+EQP-0048,Infusion pump,H01-CAR,Functional,2027-02-28,In Use
+EQP-0049,Infusion pump,H01-CAR,Functional,2026-12-24,In Use
+EQP-0050,Patient monitor,H01-CAR,Faulty,2027-04-04,Unavailable
+EQP-0051,Patient monitor,H01-CAR,Functional,2027-01-28,In Use
+EQP-0052,Patient monitor,H01-CAR,Functional,2027-01-08,Available
+EQP-0053,Infusion pump,H01-SUR,Under Maintenance,2027-04-05,Unavailable
+EQP-0054,Infusion pump,H01-SUR,Functional,2027-03-20,Available
+EQP-0055,Infusion pump,H01-SUR,Functional,2027-04-02,In Use
+EQP-0056,Infusion pump,H01-SUR,Functional,2027-03-16,In Use
+EQP-0057,Patient hoist,H01-SUR,Faulty,2027-02-15,Unavailable
+EQP-0058,Patient hoist,H01-SUR,Functional,2026-12-18,In Use
+EQP-0059,Infusion pump,H01-ORT,Functional,2027-04-20,In Use
+EQP-0060,Infusion pump,H01-ORT,Functional,2027-03-28,Available
+EQP-0061,Infusion pump,H01-ORT,Functional,2027-03-03,Available
+EQP-0062,Infusion pump,H01-ORT,Faulty,2026-12-19,Unavailable
+EQP-0063,Patient hoist,H01-ORT,Functional,2027-03-29,Available
+EQP-0064,Patient hoist,H01-ORT,Functional,2026-12-23,In Use
+EQP-0065,Negative-pressure unit,H01-ISO,Functional,2027-01-14,In Use
+EQP-0066,Negative-pressure unit,H01-ISO,Functional,2027-03-02,Available
+EQP-0067,Negative-pressure unit,H01-ISO,Functional,2027-04-12,Available
+EQP-0068,Negative-pressure unit,H01-ISO,Faulty,2027-01-01,Unavailable
+EQP-0069,Infusion pump,H01-ISO,Functional,2027-03-04,Available
+EQP-0070,Infusion pump,H01-ISO,Functional,2027-01-10,Available
+EQP-0071,Infusion pump,H01-ISO,Functional,2027-03-17,In Use
+EQP-0072,Defibrillator,H02-ED,Functional,2027-02-06,In Use
+EQP-0073,Defibrillator,H02-ED,Functional,2027-01-04,Available
+EQP-0074,Defibrillator,H02-ED,Functional,2027-04-13,In Use
+EQP-0075,Patient monitor,H02-ED,Functional,2027-04-05,In Use
+EQP-0076,Patient monitor,H02-ED,Functional,2027-01-07,Available
+EQP-0077,Patient monitor,H02-ED,Faulty,2027-01-21,Unavailable
+EQP-0078,Patient monitor,H02-ED,Functional,2027-03-14,In Use
+EQP-0079,Patient monitor,H02-ED,Functional,2027-04-12,In Use
+EQP-0080,Patient monitor,H02-ED,Functional,2027-03-06,Available
+EQP-0081,Portable X-ray,H02-ED,Functional,2027-01-15,In Use
+EQP-0082,Ventilator,H02-ICU,Functional,2027-03-27,Available
+EQP-0083,Ventilator,H02-ICU,Under Maintenance,2027-02-21,Unavailable
+EQP-0084,Ventilator,H02-ICU,Under Maintenance,2027-03-21,Unavailable
+EQP-0085,Ventilator,H02-ICU,Functional,2027-03-03,In Use
+EQP-0086,Ventilator,H02-ICU,Functional,2027-01-10,In Use
+EQP-0087,Ventilator,H02-ICU,Faulty,2027-03-24,Unavailable
+EQP-0088,Patient monitor,H02-ICU,Functional,2027-04-04,Available
+EQP-0089,Patient monitor,H02-ICU,Functional,2027-02-16,In Use
+EQP-0090,Patient monitor,H02-ICU,Faulty,2027-03-26,Unavailable
+EQP-0091,Patient monitor,H02-ICU,Functional,2027-02-04,In Use
+EQP-0092,Patient monitor,H02-ICU,Functional,2027-02-03,Available
+EQP-0093,Patient monitor,H02-ICU,Functional,2027-03-28,Available
+EQP-0094,Infusion pump,H02-ICU,Functional,2027-02-08,Available
+EQP-0095,Infusion pump,H02-ICU,Functional,2027-02-19,In Use
+EQP-0096,Infusion pump,H02-ICU,Functional,2027-02-18,In Use
+EQP-0097,Infusion pump,H02-ICU,Functional,2027-03-25,In Use
+EQP-0098,Infusion pump,H02-ICU,Functional,2026-12-28,In Use
+EQP-0099,Infusion pump,H02-ICU,Functional,2027-04-10,In Use
+EQP-0100,Infusion pump,H02-GEN,Functional,2027-01-30,Available
+EQP-0101,Infusion pump,H02-GEN,Functional,2027-01-05,In Use
+EQP-0102,Infusion pump,H02-GEN,Functional,2027-01-18,In Use
+EQP-0103,Infusion pump,H02-GEN,Functional,2027-03-03,Available
+EQP-0104,Infusion pump,H02-GEN,Functional,2027-01-15,In Use
+EQP-0105,Patient monitor,H02-GEN,Functional,2026-12-26,In Use
+EQP-0106,Patient monitor,H02-GEN,Functional,2026-12-28,In Use
+EQP-0107,Patient monitor,H02-GEN,Functional,2026-12-24,In Use
+EQP-0108,Infusion pump,H02-SUR,Functional,2027-01-30,Available
+EQP-0109,Infusion pump,H02-SUR,Functional,2027-02-21,Available
+EQP-0110,Infusion pump,H02-SUR,Functional,2027-02-27,In Use
+EQP-0111,Infusion pump,H02-SUR,Functional,2027-03-26,In Use
+EQP-0112,Patient hoist,H02-SUR,Functional,2027-04-09,Available
+EQP-0113,Patient hoist,H02-SUR,Functional,2027-03-07,Available

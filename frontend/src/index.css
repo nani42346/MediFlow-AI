@@ -1,0 +1,145 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --font-accent: Georgia, 'Times New Roman', serif;
+  --color-navy-950: #120b38;
+  --color-navy-900: #1f1659;
+  --color-navy-800: #2c2173;
+  --color-navy-700: #3b2e92;
+  --color-ink: #17113d;
+  --color-muted: #5b5578;
+  --color-line: #e5e0f4;
+  --color-canvas: #f3f1fa;
+  --color-teal-brand: #4f3bd6;
+  --color-teal-50: #ece8fd;
+  --color-lime-brand: #d5f35b;
+  --color-surface: #ffffff;
+  --color-solid: #1f1659;
+  --color-on-solid: #ffffff;
+  /* lavender greys */
+  --color-slate-50: #f6f4fd;
+  --color-slate-100: #eeebfa;
+  --color-slate-200: #e0dbf2;
+  --color-slate-300: #cbc4e4;
+  --color-slate-400: #8f88ad;
+  --radius-md: 0.65rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 1.9rem;
+}
+
+:root { --series-1: #5b46e0; --series-2: #e2558d; --series-3: #7a9a12; --series-rest: #a29bc0; --grid: #ebe7f7; }
+
+/* Dark mode: the same names with night values. The printable report always stays light. */
+:root[data-theme='dark']:not(:has(.print-sheet)) {
+  color-scheme: dark;
+  --series-1: #8674f5; --series-2: #e0609a; --series-3: #829f25; --series-rest: #6a628f; --grid: #29234c;
+  --color-surface: #16112f; --color-solid: #d3c8ff; --color-on-solid: #150e3c;
+  --color-ink: #ece8ff; --color-muted: #a8a1cb; --color-line: #2c2651; --color-canvas: #06041a;
+  --color-teal-brand: #ab9dff; --color-teal-50: #2a2358;
+  --color-slate-50: #1c173b; --color-slate-100: #241e48; --color-slate-200: #2f285a; --color-slate-300: #463e79; --color-slate-400: #8780b0; --color-slate-600: #bbb4da; --color-slate-700: #d2ccea;
+  --color-emerald-50: #12352b; --color-emerald-200: #1f5a45; --color-emerald-700: #6fd6a6; --color-emerald-800: #8be0b8; --color-emerald-950: #c9f5e0;
+  --color-amber-50: #38290f; --color-amber-200: #6b5220; --color-amber-300: #6b5220; --color-amber-600: #f0b64a; --color-amber-800: #f5cf7c; --color-amber-900: #f7d892; --color-amber-950: #fbe9bd;
+  --color-red-50: #3b1526; --color-red-200: #6b2740; --color-red-700: #ff8d98; --color-red-800: #ffa6ae; --color-red-900: #ffc2c8; --color-red-950: #ffdfe2;
+  --color-blue-50: #17264f; --color-blue-800: #a5c6ff; --color-blue-900: #c0d7ff;
+}
+
+@layer base {
+  body { @apply bg-canvas text-ink antialiased; }
+  button:not(:disabled), select, summary { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-teal-brand); outline-offset: 2px; }
+}
+
+@keyframes flow { to { stroke-dashoffset: -16; } }
+.flow-active { stroke-dasharray: 6 4; animation: flow .7s linear infinite; }
+
+@keyframes bubble { from { opacity: 0; transform: translateY(8px) scale(.94); } }
+.companion-bubble { transform-origin: 80% 100%; animation: bubble .25s ease-out; }
+/* Urgent alerts: the bell blinks about once a second, well below the rate that can harm people sensitive to flashing. */
+@keyframes bell-blink { 0%, 100% { background-color: #dc2626; box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.6); } 50% { background-color: #7f1d1d; box-shadow: 0 0 0 9px rgba(220, 38, 38, 0); } }
+@keyframes bell-ring { 0%, 50%, 100% { transform: rotate(0); } 10%, 30% { transform: rotate(16deg); } 20%, 40% { transform: rotate(-16deg); } }
+.bell-urgent { background-color: #dc2626; animation: bell-blink 1.1s ease-in-out infinite; }
+.bell-ring { transform-origin: 50% 10%; animation: bell-ring 2.2s ease-in-out infinite; }
+@keyframes toast { from { opacity: 0; transform: translateY(-14px); } }
+.toast-in { animation: toast .25s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Policy text */
+.prose-policy h1 { display: none; }
+.prose-policy h2 { @apply mt-5 mb-1.5 text-sm font-semibold text-ink; }
+.prose-policy p, .prose-policy li { @apply text-sm leading-6 text-slate-700; }
+.prose-policy ol { @apply list-decimal space-y-1 pl-5; }
+.prose-policy ul { @apply list-disc space-y-1 pl-5; }
+.prose-policy blockquote { @apply border-l-2 border-amber-400 bg-amber-50 px-3 py-1.5; }
+.prose-policy table { display: none; }
+
+/* Printing shows only the report view */
+@media print {
+  body { background: #fff; }
+  body.printing #root { display: none; }
+  body.printing .print-root { position: static !important; display: block !important; overflow: visible !important; background: #fff !important; padding: 0 !important; }
+  body.printing .print-sheet { max-width: none !important; box-shadow: none !important; }
+  .no-print { display: none !important; }
+}
+
+/* ---------- Look and feel */
+.shell {
+  background:
+    radial-gradient(760px 560px at 16% 0, #cbc1f7 0%, transparent 70%),
+    radial-gradient(760px 760px at 100% 420px, #e2ebc9 0%, transparent 70%),
+    radial-gradient(640px 520px at 70% 1050px, #f3dcec 0%, transparent 70%),
+    #e9e5f7;
+}
+.indigo { background: linear-gradient(135deg, var(--color-navy-800), #170e47 75%); }
+.indigo-wide { background: linear-gradient(90deg, var(--color-navy-800), #170e47 80%); }
+.rail { background: linear-gradient(180deg, var(--color-navy-800), #130b3b); box-shadow: 0 18px 40px -16px rgba(31, 22, 89, 0.55); }
+.orb { background: radial-gradient(circle at 35% 30%, #fff, #c9bcff 70%); box-shadow: 0 0 22px rgba(190, 172, 255, 0.65); }
+
+/* Cards: a soft shadow, and a violet edge on hover */
+.panel { box-shadow: 0 14px 34px -22px rgba(58, 42, 140, 0.45); transition: box-shadow 0.25s ease; }
+.panel:hover { box-shadow: 0 0 0 1.5px #b3a4f5, 0 22px 44px -22px rgba(58, 42, 140, 0.6); }
+/* Small tiles also rise a little */
+.lift { transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.2s ease; }
+.lift:hover { transform: translateY(-3px); box-shadow: 0 0 0 1.5px #b3a4f5, 0 18px 32px -18px rgba(58, 42, 140, 0.6); }
+.no-bar { scrollbar-width: none; }
+
+[data-theme='dark']:not(:has(.print-sheet)) {
+  & .shell { background: radial-gradient(760px 560px at 22% 0, #2b2166 0%, transparent 70%), radial-gradient(700px 700px at 100% 420px, #1c2118 0%, transparent 70%), radial-gradient(640px 520px at 70% 1050px, #2a1230 0%, transparent 70%), #0e0a24; }
+  & .rail, & .indigo { box-shadow: 0 0 0 1px #3a3174; }
+  & .panel { box-shadow: 0 16px 34px -20px #000; }
+  & .panel:hover, & .lift:hover { box-shadow: 0 0 0 1.5px #6d5ddb, 0 20px 40px -20px #000; }
+}
+
+.theme-switching *, .theme-switching *::before, .theme-switching *::after { transition: none !important; }
+
+/* ---------- Dropdowns: real <select> elements with a themed list. Older browsers keep their own list. */
+select { --pick: var(--color-solid); --on-pick: var(--color-on-solid); --hover: var(--color-slate-100); --list: var(--color-surface); --edge: var(--color-line); --text: var(--color-ink); }
+.login-select { --pick: #0f7f76; --on-pick: #fff; --hover: #e3f1ef; --list: #fff; --edge: #cfdbe8; --text: #0f2747; }
+@supports (appearance: base-select) {
+  select, select::picker(select) { appearance: base-select; }
+  select { align-items: center; justify-content: space-between; gap: 0.6rem; overflow: hidden; white-space: nowrap; }
+  select::picker-icon { content: ''; flex: none; width: 0.5rem; height: 0.5rem; margin: 0 0.2rem 0.25rem 0; border: solid currentColor; border-width: 0 2px 2px 0; opacity: 0.65; transform: rotate(45deg); transition: transform 0.2s ease, margin 0.2s ease; }
+  select:open::picker-icon { transform: rotate(225deg); margin-bottom: -0.2rem; }
+  .login-select::picker-icon { display: none; }
+  select::picker(select) {
+    margin-block: 0.45rem; padding: 0.4rem; border: 1px solid var(--edge); border-radius: 1.35rem; background: var(--list); color: var(--text);
+    box-shadow: 0 24px 48px -20px rgba(31, 22, 89, 0.55); max-height: min(20rem, 45vh); position-try-order: normal; overflow: hidden auto; scrollbar-width: thin; scrollbar-color: var(--color-slate-400) transparent;
+    opacity: 0; transform: translateY(-6px); transition: opacity 0.16s ease, transform 0.16s ease, overlay 0.16s allow-discrete, display 0.16s allow-discrete;
+  }
+  select:open::picker(select) { opacity: 1; transform: none; }
+  @starting-style { select:open::picker(select) { opacity: 0; transform: translateY(-6px); } }
+  select option { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; min-height: 2.5rem; padding: 0.45rem 0.9rem; border-radius: 1rem; font-size: 0.875rem; font-weight: 500; white-space: nowrap; color: var(--text); cursor: pointer; }
+  select option + option { margin-top: 0.15rem; }
+  select option:is(:hover, :focus-visible) { background: var(--hover); }
+  select option:focus-visible { outline: 2px solid var(--pick); outline-offset: -2px; }
+  select option:checked { background: var(--pick); color: var(--on-pick); }
+  select option:checked:focus-visible { outline-color: var(--on-pick); outline-offset: -4px; }
+  select option::checkmark { order: 1; }
+  select option:not(:checked)::checkmark { visibility: hidden; }
+  select option:disabled { display: none; }
+  .login-select option { min-height: 3rem; font-size: 1rem; }
+}

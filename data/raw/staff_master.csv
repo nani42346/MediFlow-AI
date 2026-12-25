@@ -1,0 +1,335 @@
+staff_id,staff_name,designation,department,hospital_id,home_unit_id,employment_status,employment_type,hourly_rate
+STF-0001,Asha Mathew,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,380
+STF-0002,Lakshmi Ali,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0003,Kiran Rao,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0004,Arjun Varma,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0005,Grace Mathew,Senior Nurse,Emergency Department,H01,H01-ED,Active,Contract,590
+STF-0006,Omar Kulkarni,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0007,Divya George,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0008,Ritu Kulkarni,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0009,Ibrahim Gill,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0010,Rohan Sethi,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0011,Ibrahim Iyer,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0012,Rohan Roy,Registered Nurse,Emergency Department,H01,H01-ED,Active,Contract,460
+STF-0013,Kiran Nair,Senior Nurse,Emergency Department,H01,H01-ED,Active,Full-time,590
+STF-0014,Samuel Joshi,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0015,Kiran Bhat,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0016,Pooja Bose,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0017,Daniel Kapoor,Senior Nurse,Emergency Department,H01,H01-ED,Active,Contract,590
+STF-0018,Thomas Mehta,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,380
+STF-0019,Aarav Thomas,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0020,Grace Menon,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0021,Fatima Kapoor,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0022,Maria Pillai,Registered Nurse,Emergency Department,H01,H01-ED,Active,Part-time,460
+STF-0023,Samuel Chandra,Registered Nurse,Emergency Department,H01,H01-ED,Active,Contract,460
+STF-0024,Divya Thomas,Senior Nurse,Emergency Department,H01,H01-ED,Active,Full-time,590
+STF-0025,Ritu Mehta,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,380
+STF-0026,Ibrahim Roy,Registered Nurse,Emergency Department,H01,H01-ED,Active,Full-time,460
+STF-0027,Thomas Khan,Doctor,Emergency Department,H01,H01-ED,Active,Full-time,1450
+STF-0028,Omar Das,Doctor,Emergency Department,H01,H01-ED,Active,Full-time,1450
+STF-0029,Fatima Roy,Doctor,Emergency Department,H01,H01-ED,Active,Full-time,1450
+STF-0030,Fatima Iyer,Healthcare Assistant,Emergency Department,H01,H01-ED,Active,Full-time,240
+STF-0031,Samuel Khan,Healthcare Assistant,Emergency Department,H01,H01-ED,Active,Full-time,240
+STF-0032,Vikram Reddy,Healthcare Assistant,Emergency Department,H01,H01-ED,Active,Full-time,240
+STF-0033,Joseph Mehta,Healthcare Assistant,Emergency Department,H01,H01-ED,Active,Full-time,240
+STF-0034,Leela Sharma,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Part-time,550
+STF-0035,Kavya Reddy,Senior Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,680
+STF-0036,Leela Das,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,470
+STF-0037,Samuel Reddy,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0038,Arjun Bhat,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Part-time,550
+STF-0039,Sanjay Sharma,Senior Nurse,Intensive Care Unit,H01,H01-ICU,Active,Part-time,680
+STF-0040,Aarav Sharma,Senior Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,680
+STF-0041,Grace Khan,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0042,Grace Shetty,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,470
+STF-0043,Ritu Das,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0044,Divya Sharma,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Part-time,550
+STF-0045,Joseph Shetty,Senior Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,680
+STF-0046,Ananya Prasad,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0047,Nikhil Joshi,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Contract,470
+STF-0048,Sanjay Kulkarni,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,470
+STF-0049,Nisha Dsouza,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0050,Arjun Saxena,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0051,Samuel Shetty,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0052,Kiran Iyer,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,470
+STF-0053,Thomas Naidu,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0054,Nikhil Shetty,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0055,Ananya Varma,Senior Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,680
+STF-0056,Farhan Ali,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Part-time,550
+STF-0057,Leela Varma,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0058,Arjun Dsouza,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,470
+STF-0059,Lakshmi Sharma,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0060,Kavya Ali,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Contract,550
+STF-0061,Sneha Iyer,Senior Nurse,Intensive Care Unit,H01,H01-ICU,Active,Part-time,680
+STF-0062,Ibrahim Sethi,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,470
+STF-0063,Lakshmi Mathew,Senior Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,680
+STF-0064,Omar Menon,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Part-time,550
+STF-0065,Sneha Kulkarni,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0066,Joseph Menon,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0067,Maria Nair,Registered Nurse,Intensive Care Unit,H01,H01-ICU,Active,Full-time,550
+STF-0068,Ananya Sharma,Doctor,Intensive Care Unit,H01,H01-ICU,Active,Full-time,1450
+STF-0069,Omar Joshi,Doctor,Intensive Care Unit,H01,H01-ICU,Active,Full-time,1450
+STF-0070,Daniel Menon,Doctor,Intensive Care Unit,H01,H01-ICU,On Leave,Full-time,1450
+STF-0071,Kavya Menon,Healthcare Assistant,Intensive Care Unit,H01,H01-ICU,Active,Full-time,240
+STF-0072,Ritu Pillai,Healthcare Assistant,Intensive Care Unit,H01,H01-ICU,Active,Full-time,240
+STF-0073,Priya Varma,Healthcare Assistant,Intensive Care Unit,H01,H01-ICU,Active,Full-time,240
+STF-0074,Ritu Joshi,Healthcare Assistant,Intensive Care Unit,H01,H01-ICU,Active,Part-time,240
+STF-0075,Arjun Das,Registered Nurse,General Medicine A,H01,H01-GMA,On Leave,Full-time,460
+STF-0076,Kavya Das,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,460
+STF-0077,Pooja Khan,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,460
+STF-0078,Aarav Ali,Senior Nurse,General Medicine A,H01,H01-GMA,Active,Part-time,590
+STF-0079,Rahul Kulkarni,Senior Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,590
+STF-0080,Daniel Das,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,460
+STF-0081,Ibrahim Ali,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,460
+STF-0082,Arjun Prasad,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,380
+STF-0083,Sanjay Naidu,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,380
+STF-0084,Farhan Mehta,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Part-time,380
+STF-0085,Ibrahim Shetty,Senior Nurse,General Medicine A,H01,H01-GMA,Active,Part-time,590
+STF-0086,Ritu Rao,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,460
+STF-0087,Fatima Ali,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,460
+STF-0088,Daniel George,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,460
+STF-0089,Asha Dsouza,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Part-time,460
+STF-0090,Meera Shetty,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,380
+STF-0091,Nikhil Chandra,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,460
+STF-0092,Joseph Dsouza,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,460
+STF-0093,Divya Fernandes,Senior Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,590
+STF-0094,Pooja Sharma,Registered Nurse,General Medicine A,H01,H01-GMA,Active,Part-time,380
+STF-0095,Samuel Varma,Senior Nurse,General Medicine A,H01,H01-GMA,Active,Full-time,590
+STF-0096,Kavya Roy,Doctor,General Medicine A,H01,H01-GMA,Active,Full-time,1450
+STF-0097,Rohan Gill,Doctor,General Medicine A,H01,H01-GMA,Active,Full-time,1450
+STF-0098,Ananya Kulkarni,Healthcare Assistant,General Medicine A,H01,H01-GMA,Active,Full-time,240
+STF-0099,Priya Kapoor,Healthcare Assistant,General Medicine A,H01,H01-GMA,Active,Full-time,240
+STF-0100,Ibrahim Joshi,Healthcare Assistant,General Medicine A,H01,H01-GMA,Active,Part-time,240
+STF-0101,Vikram Mathew,Healthcare Assistant,General Medicine A,H01,H01-GMA,Active,Full-time,240
+STF-0102,Arjun Bose,Senior Nurse,General Medicine B,H01,H01-GMB,Active,Part-time,590
+STF-0103,Fatima Bhat,Senior Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,590
+STF-0104,Samuel Menon,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,460
+STF-0105,Leela Naidu,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,460
+STF-0106,Ananya Das,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,460
+STF-0107,Kavya Sethi,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,380
+STF-0108,Thomas Nair,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Contract,460
+STF-0109,Farhan Sharma,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,460
+STF-0110,Nikhil George,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,380
+STF-0111,Sanjay Reddy,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Part-time,380
+STF-0112,Maria Gill,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Part-time,460
+STF-0113,Pooja Varma,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,460
+STF-0114,Farhan George,Senior Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,590
+STF-0115,Lakshmi Saxena,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Part-time,380
+STF-0116,Omar Thomas,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,460
+STF-0117,Rahul Naidu,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,460
+STF-0118,Rahul Das,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Contract,380
+STF-0119,Rahul Dsouza,Senior Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,590
+STF-0120,Rahul Varma,Senior Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,590
+STF-0121,Sanjay Sethi,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Full-time,460
+STF-0122,Vikram Fernandes,Registered Nurse,General Medicine B,H01,H01-GMB,Active,Part-time,460
+STF-0123,Ananya Gill,Doctor,General Medicine B,H01,H01-GMB,Active,Full-time,1450
+STF-0124,Samuel Sharma,Doctor,General Medicine B,H01,H01-GMB,Active,Full-time,1450
+STF-0125,Arjun Shetty,Healthcare Assistant,General Medicine B,H01,H01-GMB,Active,Full-time,240
+STF-0126,Grace Saxena,Healthcare Assistant,General Medicine B,H01,H01-GMB,Active,Contract,240
+STF-0127,Asha Rao,Healthcare Assistant,General Medicine B,H01,H01-GMB,Active,Full-time,240
+STF-0128,Daniel Naidu,Healthcare Assistant,General Medicine B,H01,H01-GMB,Active,Full-time,240
+STF-0129,Nikhil Mehta,Registered Nurse,Cardiology,H01,H01-CAR,Active,Full-time,460
+STF-0130,Farhan Bose,Registered Nurse,Cardiology,H01,H01-CAR,Active,Full-time,460
+STF-0131,Samuel Prasad,Registered Nurse,Cardiology,H01,H01-CAR,Active,Full-time,460
+STF-0132,Samuel Gill,Senior Nurse,Cardiology,H01,H01-CAR,Active,Full-time,590
+STF-0133,Maria Dsouza,Senior Nurse,Cardiology,H01,H01-CAR,Active,Full-time,590
+STF-0134,Thomas Saxena,Registered Nurse,Cardiology,H01,H01-CAR,Active,Full-time,380
+STF-0135,Daniel Prasad,Registered Nurse,Cardiology,H01,H01-CAR,Active,Part-time,380
+STF-0136,Asha Prasad,Registered Nurse,Cardiology,H01,H01-CAR,Active,Full-time,460
+STF-0137,Nikhil Prasad,Registered Nurse,Cardiology,H01,H01-CAR,Active,Full-time,460
+STF-0138,Ananya Joshi,Registered Nurse,Cardiology,H01,H01-CAR,Active,Full-time,380
+STF-0139,Omar Naidu,Senior Nurse,Cardiology,H01,H01-CAR,Active,Full-time,590
+STF-0140,Asha Reddy,Registered Nurse,Cardiology,H01,H01-CAR,Active,Full-time,460
+STF-0141,Vikram Shetty,Senior Nurse,Cardiology,H01,H01-CAR,Active,Contract,590
+STF-0142,Grace George,Registered Nurse,Cardiology,H01,H01-CAR,Active,Full-time,380
+STF-0143,Divya Pillai,Senior Nurse,Cardiology,H01,H01-CAR,Active,Full-time,590
+STF-0144,Rahul Ali,Registered Nurse,Cardiology,H01,H01-CAR,Active,Full-time,380
+STF-0145,Omar Prasad,Registered Nurse,Cardiology,H01,H01-CAR,Active,Full-time,460
+STF-0146,Thomas Gill,Doctor,Cardiology,H01,H01-CAR,Active,Full-time,1450
+STF-0147,Divya Kapoor,Doctor,Cardiology,H01,H01-CAR,Active,Full-time,1450
+STF-0148,Rahul Bhat,Healthcare Assistant,Cardiology,H01,H01-CAR,Active,Full-time,240
+STF-0149,Aarav Rao,Healthcare Assistant,Cardiology,H01,H01-CAR,Active,Contract,240
+STF-0150,Priya Bose,Healthcare Assistant,Cardiology,H01,H01-CAR,Active,Full-time,240
+STF-0151,Nisha Khan,Healthcare Assistant,Cardiology,H01,H01-CAR,Active,Full-time,240
+STF-0152,Fatima Khan,Senior Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,590
+STF-0153,Rohan Rao,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0154,Fatima Mathew,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0155,Thomas Menon,Senior Nurse,Surgical Ward,H01,H01-SUR,Active,Part-time,590
+STF-0156,Joseph Nair,Senior Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,590
+STF-0157,Fatima Chandra,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,380
+STF-0158,Kiran Sethi,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,380
+STF-0159,Vikram Varma,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0160,Farhan Saxena,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,380
+STF-0161,Fatima George,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0162,Rohan Das,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,380
+STF-0163,Divya Shetty,Senior Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,590
+STF-0164,Farhan Nair,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0165,Lakshmi Thomas,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0166,Aarav Nair,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0167,Fatima Shetty,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Part-time,380
+STF-0168,Grace Bose,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0169,Arjun Fernandes,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0170,Kavya Mehta,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Part-time,460
+STF-0171,Rahul George,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0172,Priya Menon,Senior Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,590
+STF-0173,Omar Mathew,Senior Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,590
+STF-0174,Kavya Nair,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0175,Lakshmi Varma,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,460
+STF-0176,Samuel Kapoor,Registered Nurse,Surgical Ward,H01,H01-SUR,Active,Full-time,380
+STF-0177,Kiran Khan,Senior Nurse,Surgical Ward,H01,H01-SUR,Active,Part-time,590
+STF-0178,Priya Das,Doctor,Surgical Ward,H01,H01-SUR,Active,Contract,1450
+STF-0179,Meera Menon,Doctor,Surgical Ward,H01,H01-SUR,Active,Full-time,1450
+STF-0180,Thomas Prasad,Healthcare Assistant,Surgical Ward,H01,H01-SUR,Active,Part-time,240
+STF-0181,Thomas Kapoor,Healthcare Assistant,Surgical Ward,H01,H01-SUR,Active,Contract,240
+STF-0182,Sanjay Mathew,Healthcare Assistant,Surgical Ward,H01,H01-SUR,Active,Full-time,240
+STF-0183,Daniel Rao,Healthcare Assistant,Surgical Ward,H01,H01-SUR,Active,Full-time,240
+STF-0184,Rahul Pillai,Senior Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,590
+STF-0185,Sneha Prasad,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Contract,460
+STF-0186,Fatima Kulkarni,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,460
+STF-0187,Ritu Bhat,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,460
+STF-0188,Rahul Mehta,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,380
+STF-0189,Nisha Kapoor,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Contract,380
+STF-0190,Priya Rao,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,460
+STF-0191,Kiran Pillai,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,460
+STF-0192,Arjun Kulkarni,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,460
+STF-0193,Maria Fernandes,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,460
+STF-0194,Priya Sethi,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Contract,380
+STF-0195,Divya Rao,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,460
+STF-0196,Ritu Shetty,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,460
+STF-0197,Rohan Reddy,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,460
+STF-0198,Rohan Ali,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,380
+STF-0199,Leela Thomas,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Full-time,380
+STF-0200,Sanjay Roy,Registered Nurse,Orthopaedics,H01,H01-ORT,Active,Part-time,460
+STF-0201,Asha Bhat,Doctor,Orthopaedics,H01,H01-ORT,Active,Full-time,1450
+STF-0202,Lakshmi Gill,Doctor,Orthopaedics,H01,H01-ORT,Active,Full-time,1450
+STF-0203,Sanjay Fernandes,Healthcare Assistant,Orthopaedics,H01,H01-ORT,Active,Full-time,240
+STF-0204,Joseph Thomas,Healthcare Assistant,Orthopaedics,H01,H01-ORT,Active,Full-time,240
+STF-0205,Rahul Prasad,Healthcare Assistant,Orthopaedics,H01,H01-ORT,Active,Full-time,240
+STF-0206,Priya Saxena,Healthcare Assistant,Orthopaedics,H01,H01-ORT,Active,Full-time,240
+STF-0207,Thomas Iyer,Registered Nurse,Isolation Unit,H01,H01-ISO,Active,Full-time,460
+STF-0208,Nisha Prasad,Senior Nurse,Isolation Unit,H01,H01-ISO,Active,Full-time,590
+STF-0209,Kavya Iyer,Registered Nurse,Isolation Unit,H01,H01-ISO,Active,Full-time,460
+STF-0210,Farhan Iyer,Registered Nurse,Isolation Unit,H01,H01-ISO,Active,Full-time,380
+STF-0211,Lakshmi Bhat,Registered Nurse,Isolation Unit,H01,H01-ISO,Active,Full-time,380
+STF-0212,Kiran Kapoor,Registered Nurse,Isolation Unit,H01,H01-ISO,Active,Contract,460
+STF-0213,Farhan Joshi,Registered Nurse,Isolation Unit,H01,H01-ISO,Active,Part-time,380
+STF-0214,Maria Kulkarni,Senior Nurse,Isolation Unit,H01,H01-ISO,Active,Full-time,590
+STF-0215,Nikhil Sethi,Registered Nurse,Isolation Unit,H01,H01-ISO,Active,Full-time,460
+STF-0216,Rahul Reddy,Registered Nurse,Isolation Unit,H01,H01-ISO,Active,Full-time,380
+STF-0217,Divya Mathew,Registered Nurse,Isolation Unit,H01,H01-ISO,Active,Full-time,460
+STF-0218,Pooja Fernandes,Registered Nurse,Isolation Unit,H01,H01-ISO,Active,Full-time,460
+STF-0219,Arjun Nair,Registered Nurse,Isolation Unit,H01,H01-ISO,Active,Full-time,460
+STF-0220,Nisha Sharma,Doctor,Isolation Unit,H01,H01-ISO,Active,Full-time,1450
+STF-0221,Samuel Das,Doctor,Isolation Unit,H01,H01-ISO,Active,Full-time,1450
+STF-0222,Leela Bhat,Healthcare Assistant,Isolation Unit,H01,H01-ISO,Active,Full-time,240
+STF-0223,Nikhil Nair,Healthcare Assistant,Isolation Unit,H01,H01-ISO,Active,Full-time,240
+STF-0224,Ibrahim Rao,Healthcare Assistant,Isolation Unit,H01,H01-ISO,Active,Full-time,240
+STF-0225,Kiran Varma,Healthcare Assistant,Isolation Unit,H01,H01-ISO,Active,Full-time,240
+STF-0226,Daniel Iyer,Senior Nurse,Emergency Department,H02,H02-ED,Active,Full-time,590
+STF-0227,Lakshmi Sethi,Registered Nurse,Emergency Department,H02,H02-ED,Active,Contract,380
+STF-0228,Lakshmi Prasad,Senior Nurse,Emergency Department,H02,H02-ED,Active,Full-time,590
+STF-0229,Maria Bhat,Registered Nurse,Emergency Department,H02,H02-ED,Active,Full-time,460
+STF-0230,Omar Kapoor,Registered Nurse,Emergency Department,H02,H02-ED,Active,Part-time,380
+STF-0231,Sneha Bhat,Senior Nurse,Emergency Department,H02,H02-ED,Active,Full-time,590
+STF-0232,Asha Shetty,Registered Nurse,Emergency Department,H02,H02-ED,Active,Full-time,460
+STF-0233,Rohan Fernandes,Senior Nurse,Emergency Department,H02,H02-ED,Active,Contract,590
+STF-0234,Sneha Pillai,Registered Nurse,Emergency Department,H02,H02-ED,Active,Part-time,460
+STF-0235,Nisha Saxena,Senior Nurse,Emergency Department,H02,H02-ED,Active,Contract,590
+STF-0236,Ibrahim Bose,Registered Nurse,Emergency Department,H02,H02-ED,Active,Full-time,460
+STF-0237,Meera Gill,Registered Nurse,Emergency Department,H02,H02-ED,Active,Full-time,460
+STF-0238,Kavya Pillai,Registered Nurse,Emergency Department,H02,H02-ED,Active,Full-time,460
+STF-0239,Rohan Iyer,Doctor,Emergency Department,H02,H02-ED,Active,Full-time,1450
+STF-0240,Rohan Mathew,Doctor,Emergency Department,H02,H02-ED,Active,Full-time,1450
+STF-0241,Rahul Menon,Doctor,Emergency Department,H02,H02-ED,Active,Full-time,1450
+STF-0242,Farhan Reddy,Healthcare Assistant,Emergency Department,H02,H02-ED,Active,Full-time,240
+STF-0243,Omar Reddy,Healthcare Assistant,Emergency Department,H02,H02-ED,Active,Full-time,240
+STF-0244,Kiran Thomas,Healthcare Assistant,Emergency Department,H02,H02-ED,Active,Part-time,240
+STF-0245,Farhan Prasad,Healthcare Assistant,Emergency Department,H02,H02-ED,Active,Full-time,240
+STF-0246,Rohan Menon,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0247,Nisha Reddy,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,470
+STF-0248,Pooja Kulkarni,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0249,Meera Dsouza,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0250,Divya Ali,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0251,Daniel Bhat,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0252,Priya Shetty,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0253,Meera Joshi,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,470
+STF-0254,Fatima Das,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0255,Rahul Sethi,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0256,Nikhil Gill,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0257,Samuel Dsouza,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0258,Divya Roy,Senior Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,680
+STF-0259,Daniel Kulkarni,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,470
+STF-0260,Nikhil Reddy,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Contract,550
+STF-0261,Samuel Rao,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0262,Farhan Khan,Registered Nurse,Intensive Care Unit,H02,H02-ICU,Active,Full-time,550
+STF-0263,Aarav Iyer,Doctor,Intensive Care Unit,H02,H02-ICU,Active,Full-time,1450
+STF-0264,Maria Mehta,Doctor,Intensive Care Unit,H02,H02-ICU,Active,Contract,1450
+STF-0265,Thomas Reddy,Doctor,Intensive Care Unit,H02,H02-ICU,Active,Part-time,1450
+STF-0266,Kavya George,Healthcare Assistant,Intensive Care Unit,H02,H02-ICU,Active,Full-time,240
+STF-0267,Aarav Sethi,Healthcare Assistant,Intensive Care Unit,H02,H02-ICU,Active,Full-time,240
+STF-0268,Divya Gill,Healthcare Assistant,Intensive Care Unit,H02,H02-ICU,Active,Contract,240
+STF-0269,Meera Bhat,Healthcare Assistant,Intensive Care Unit,H02,H02-ICU,Active,Part-time,240
+STF-0270,Pooja Pillai,Senior Nurse,General Medicine,H02,H02-GEN,Active,Full-time,590
+STF-0271,Daniel Khan,Registered Nurse,General Medicine,H02,H02-GEN,Active,Full-time,460
+STF-0272,Sneha Roy,Senior Nurse,General Medicine,H02,H02-GEN,Active,Full-time,590
+STF-0273,Grace Dsouza,Registered Nurse,General Medicine,H02,H02-GEN,Active,Full-time,460
+STF-0274,Sneha Rao,Registered Nurse,General Medicine,H02,H02-GEN,Active,Full-time,460
+STF-0275,Joseph Joshi,Registered Nurse,General Medicine,H02,H02-GEN,Active,Full-time,460
+STF-0276,Samuel Sethi,Registered Nurse,General Medicine,H02,H02-GEN,Active,Full-time,380
+STF-0277,Joseph George,Registered Nurse,General Medicine,H02,H02-GEN,Active,Full-time,460
+STF-0278,Ananya Iyer,Senior Nurse,General Medicine,H02,H02-GEN,Active,Full-time,590
+STF-0279,Pooja Joshi,Registered Nurse,General Medicine,H02,H02-GEN,Active,Full-time,380
+STF-0280,Kiran Chandra,Senior Nurse,General Medicine,H02,H02-GEN,Active,Full-time,590
+STF-0281,Arjun Khan,Registered Nurse,General Medicine,H02,H02-GEN,Active,Full-time,460
+STF-0282,Asha Varma,Registered Nurse,General Medicine,H02,H02-GEN,Active,Full-time,460
+STF-0283,Samuel Thomas,Registered Nurse,General Medicine,H02,H02-GEN,Active,Full-time,460
+STF-0284,Omar Sharma,Registered Nurse,General Medicine,H02,H02-GEN,Active,Contract,460
+STF-0285,Nikhil Kapoor,Registered Nurse,General Medicine,H02,H02-GEN,On Leave,Full-time,380
+STF-0286,Fatima Mehta,Registered Nurse,General Medicine,H02,H02-GEN,Active,Full-time,460
+STF-0287,Sanjay Thomas,Doctor,General Medicine,H02,H02-GEN,Active,Contract,1450
+STF-0288,Grace Nair,Doctor,General Medicine,H02,H02-GEN,Active,Part-time,1450
+STF-0289,Maria Mathew,Healthcare Assistant,General Medicine,H02,H02-GEN,Active,Full-time,240
+STF-0290,Aarav George,Healthcare Assistant,General Medicine,H02,H02-GEN,Active,Full-time,240
+STF-0291,Ananya Bose,Healthcare Assistant,General Medicine,H02,H02-GEN,Active,Full-time,240
+STF-0292,Asha Thomas,Healthcare Assistant,General Medicine,H02,H02-GEN,Active,Part-time,240
+STF-0293,Rahul Rao,Senior Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,590
+STF-0294,Ibrahim Bhat,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,460
+STF-0295,Fatima Nair,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,460
+STF-0296,Nikhil Roy,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,380
+STF-0297,Sneha George,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,460
+STF-0298,Vikram Sharma,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,460
+STF-0299,Meera Fernandes,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,460
+STF-0300,Vikram Das,Senior Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,590
+STF-0301,Vikram Nair,Senior Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,590
+STF-0302,Kavya Khan,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,380
+STF-0303,Sanjay Gill,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,460
+STF-0304,Arjun Roy,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,380
+STF-0305,Sanjay Chandra,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Part-time,460
+STF-0306,Divya Iyer,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,460
+STF-0307,Daniel Mathew,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Full-time,380
+STF-0308,Grace Gill,Senior Nurse,Surgical Ward,H02,H02-SUR,Active,Part-time,590
+STF-0309,Vikram Bhat,Registered Nurse,Surgical Ward,H02,H02-SUR,Active,Contract,460
+STF-0310,Omar Fernandes,Doctor,Surgical Ward,H02,H02-SUR,Active,Full-time,1450
+STF-0311,Meera Iyer,Doctor,Surgical Ward,H02,H02-SUR,Active,Full-time,1450
+STF-0312,Vikram Sethi,Healthcare Assistant,Surgical Ward,H02,H02-SUR,Active,Full-time,240
+STF-0313,Sanjay Nair,Healthcare Assistant,Surgical Ward,H02,H02-SUR,Active,Full-time,240
+STF-0314,Leela Gill,Healthcare Assistant,Surgical Ward,H02,H02-SUR,Active,Full-time,240
+STF-0315,Samuel Mathew,Healthcare Assistant,Surgical Ward,H02,H02-SUR,Active,Full-time,240
+STF-0316,Daniel Fernandes,Housekeeping,General Medicine A,H01,H01-GMA,Active,Full-time,200
+STF-0317,Daniel Sharma,Housekeeping,General Medicine A,H01,H01-GMA,Active,Full-time,200
+STF-0318,Rahul Sharma,Housekeeping,General Medicine A,H01,H01-GMA,Active,Full-time,200
+STF-0319,Lakshmi Rao,Housekeeping,General Medicine A,H01,H01-GMA,Active,Full-time,200
+STF-0320,Omar Gill,Housekeeping,General Medicine A,H01,H01-GMA,Active,Full-time,200
+STF-0321,Sneha Khan,Housekeeping,General Medicine A,H01,H01-GMA,Active,Full-time,200
+STF-0322,Meera Thomas,Housekeeping,General Medicine A,H01,H01-GMA,Active,Full-time,200
+STF-0323,Daniel Bose,Housekeeping,General Medicine A,H01,H01-GMA,Active,Part-time,200
+STF-0324,Lakshmi Mehta,Bed Manager,General Medicine A,H01,H01-GMA,Active,Part-time,620
+STF-0325,Sanjay Mehta,Bed Manager,General Medicine A,H01,H01-GMA,Active,Full-time,620
+STF-0326,Ritu Kapoor,Bed Manager,General Medicine A,H01,H01-GMA,Active,Full-time,620
+STF-0327,Nisha Chandra,Housekeeping,General Medicine,H02,H02-GEN,Active,Part-time,200
+STF-0328,Ananya Reddy,Housekeeping,General Medicine,H02,H02-GEN,Active,Full-time,200
+STF-0329,Rohan Pillai,Housekeeping,General Medicine,H02,H02-GEN,Active,Full-time,200
+STF-0330,Thomas Mathew,Housekeeping,General Medicine,H02,H02-GEN,Active,Full-time,200
+STF-0331,Aarav Varma,Housekeeping,General Medicine,H02,H02-GEN,Active,Full-time,200
+STF-0332,Sneha Sharma,Bed Manager,General Medicine,H02,H02-GEN,Active,Full-time,620
+STF-0333,Sanjay George,Bed Manager,General Medicine,H02,H02-GEN,Active,Full-time,620
+STF-0334,Kiran Kulkarni,Bed Manager,General Medicine,H02,H02-GEN,Active,Full-time,620
