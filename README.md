@@ -39,23 +39,7 @@ A hospital can have empty beds while emergency patients still wait, because the 
 
 ## Architecture
 
-```mermaid
-flowchart TD
-  Q[Manager asks a question] --> S["<b>Supervisor</b><br/>Finds the topic and picks the agents"]
-  S --> B & C & P
-  subgraph A["Specialist agents: only those needed, running at the same time"]
-    B["<b>Bed and Flow</b><br/>Beds, emergency waits, discharges, forecast"]
-    C["<b>Staffing and Cost</b><br/>Qualified nurses, safe cover, budget"]
-    P["<b>Policy and Scheduling</b><br/>Approved policies, theatre clashes"]
-  end
-  B & C & P --> T[("Python and SQL tools<br/>Hospital database and policy library")]
-  T --> V["<b>Validation Engine</b><br/>Fixed rules re-check evidence and actions, no AI"]
-  V --> R["<b>Answer and suggested actions</b><br/>Supervisor explains the result with evidence"]
-  R --> H{"<b>Manager decides</b><br/>The workflow pauses"}
-  H -->|Approve| I[Simulated action, then department inbox]
-  H -->|Reject| L[Audit log]
-  H -->|Revise| Q
-```
+<img src="docs/architecture.png" width="760" alt="Architecture: a manager asks a question; the Supervisor picks the agents; the Bed and Flow, Staffing and Cost, and Policy and Scheduling agents run at the same time and use Python and SQL tools; the Validation Engine checks the evidence with fixed rules; the Supervisor explains the answer; the manager approves, rejects or asks for changes.">
 
 - **LangGraph** connects the steps, runs the agents in parallel and pauses for the manager's decision.
 - **Gemini** understands the question, can choose extra tools and writes the explanation. If it is unavailable, built-in rules take over.
